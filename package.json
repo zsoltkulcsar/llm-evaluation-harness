@@ -1,0 +1,11 @@
+{
+  "name": "llm-evaluation-harness",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test",
+    "evaluate": "node src/cli.js",
+    "benchmark": "node src/cli.js --matrix"
+  }
+}

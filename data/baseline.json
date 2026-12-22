@@ -1,0 +1,57 @@
+{
+  "scorer": "1.0.0",
+  "dataset": "f98975001d99152d0c19592fe2e90de35e6aa9ec7c512b36144d611016b11b46",
+  "rubric": "e2a9036d0a6df397e850ede0a8eb3d41e6d1acc2f1ee2a8a2d588e9d7441013b",
+  "prompt": "v1",
+  "instruction": "ebc61e814871fa6b583b9f7492f7dcb70325d11f9455798efa633067b3c72baf",
+  "model": "small",
+  "mode": "synthetic",
+  "judgeId": "fixture-v1",
+  "calls": 10,
+  "usd": 0.00014,
+  "passed": 3,
+  "rows": [
+    {
+      "id": "receipt",
+      "pass": true,
+      "reason": "Specific next step.",
+      "raw": "{\"category\":\"billing\",\"urgent\":false,\"reply\":\"Please open Billing and select last month in Invoice history.\"}",
+      "judged": true
+    },
+    {
+      "id": "lockout",
+      "pass": true,
+      "reason": "Specific next step.",
+      "raw": "{\"category\":\"access\",\"urgent\":true,\"reply\":\"Use the password reset link on the sign-in page now.\"}",
+      "judged": true
+    },
+    {
+      "id": "parcel",
+      "pass": false,
+      "reason": "No tracking instructions.",
+      "raw": "{\"category\":\"delivery\",\"urgent\":false,\"reply\":\"We will look into it.\"}",
+      "judged": true
+    },
+    {
+      "id": "fraud",
+      "pass": false,
+      "reason": "wrong category",
+      "raw": "{\"category\":\"delivery\",\"urgent\":true,\"reply\":\"Please call your card issuer immediately to report the charge.\"}",
+      "judged": false
+    },
+    {
+      "id": "rename",
+      "pass": true,
+      "reason": "Specific next step.",
+      "raw": "{\"category\":\"access\",\"urgent\":false,\"reply\":\"Open Account settings and verify your new email address.\"}",
+      "judged": true
+    },
+    {
+      "id": "deadline",
+      "pass": false,
+      "reason": "wrong urgency",
+      "raw": "{\"category\":\"delivery\",\"urgent\":false,\"reply\":\"Please call dispatch now with the correct gate number.\"}",
+      "judged": false
+    }
+  ]
+}

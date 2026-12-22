@@ -1,0 +1,8 @@
+{
+  "endpoint": "https://api.openai.com/v1/chat/completions",
+  "models": {
+    "small": {"id":"REPLACE_SMALL","input":null,"output":null},
+    "large": {"id":"REPLACE_LARGE","input":null,"output":null},
+    "judge": {"id":"REPLACE_JUDGE","input":null,"output":null}
+  }
+}

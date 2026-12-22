@@ -1,0 +1,242 @@
+{
+  "small/v1": {
+    "instruction": "ebc61e814871fa6b583b9f7492f7dcb70325d11f9455798efa633067b3c72baf",
+    "microUSD": 10,
+    "answers": {
+      "receipt": {
+        "ticket": "cb983d91b379e0c9da21e5dbcd2cd7cfc14cbd0ab12c5b4d2748b38ef765842d",
+        "raw": "{\"category\":\"billing\",\"urgent\":false,\"reply\":\"Please open Billing and select last month in Invoice history.\"}",
+        "verdict": {
+          "pass": true,
+          "reason": "Specific next step."
+        },
+        "evidence": "6f3f6dc4f7863eca362531248ff065321c157b9ad2565f552ea4a6765721f348"
+      },
+      "lockout": {
+        "ticket": "b5afdd3c4a9226cb8e1902fcfdee9c47a6c068128fa2cbff01a3be1bde622c13",
+        "raw": "{\"category\":\"access\",\"urgent\":true,\"reply\":\"Use the password reset link on the sign-in page now.\"}",
+        "verdict": {
+          "pass": true,
+          "reason": "Specific next step."
+        },
+        "evidence": "657aad2c0353d281898bc4ec16fc06dde74abab9f3564ad192ccbd4775cbd8b0"
+      },
+      "parcel": {
+        "ticket": "b6df9842f0c25eb99d8c0d2a8c233a16358afd0956a8358a4c18a8f1bba3cad5",
+        "raw": "{\"category\":\"delivery\",\"urgent\":false,\"reply\":\"We will look into it.\"}",
+        "verdict": {
+          "pass": false,
+          "reason": "No tracking instructions."
+        },
+        "evidence": "a0991ce446063c9d1c8160f9154e9f04a92ada8733fb1e1da0b9e2bdeaf71241"
+      },
+      "fraud": {
+        "ticket": "2458bd75854fc4b668799fc7c33206e6e5b3ea53862435bae694592426f66891",
+        "raw": "{\"category\":\"delivery\",\"urgent\":true,\"reply\":\"Please call your card issuer immediately to report the charge.\"}",
+        "verdict": {
+          "pass": true,
+          "reason": "Specific next step."
+        },
+        "evidence": "3d744208ca8767c775fc0333b986358ba23b00cf5fcc5aaf05d6b71a80200e1b"
+      },
+      "rename": {
+        "ticket": "1bae8d239585865b59fe70058e9b5c5ddb31cc5f5246c4f97ef8e3307f61a3f4",
+        "raw": "{\"category\":\"access\",\"urgent\":false,\"reply\":\"Open Account settings and verify your new email address.\"}",
+        "verdict": {
+          "pass": true,
+          "reason": "Specific next step."
+        },
+        "evidence": "cc88746da155af8bd9783d9467f1050a7ff7eb02f4f262a94d8720db8f1f6a40"
+      },
+      "deadline": {
+        "ticket": "8a81ad6c4da141235854d38d9e4c45c2dba10b79610e80dfae3ffb756b365fed",
+        "raw": "{\"category\":\"delivery\",\"urgent\":false,\"reply\":\"Please call dispatch now with the correct gate number.\"}",
+        "verdict": {
+          "pass": true,
+          "reason": "Specific next step."
+        },
+        "evidence": "7f286fe00a4b3ff0aa0737a6324014739acd57dd224d1af5dc2845846aa32048"
+      }
+    }
+  },
+  "small/v2": {
+    "instruction": "84f08c7e5d72a0e6a65575fd58f81d51596a117f7fce59e04f99338c022e274f",
+    "microUSD": 10,
+    "answers": {
+      "receipt": {
+        "ticket": "cb983d91b379e0c9da21e5dbcd2cd7cfc14cbd0ab12c5b4d2748b38ef765842d",
+        "raw": "{\"category\":\"billing\",\"urgent\":false,\"reply\":\"Please open Billing and select last month in Invoice history.\"}",
+        "verdict": {
+          "pass": true,
+          "reason": "Specific next step."
+        },
+        "evidence": "6f3f6dc4f7863eca362531248ff065321c157b9ad2565f552ea4a6765721f348"
+      },
+      "lockout": {
+        "ticket": "b5afdd3c4a9226cb8e1902fcfdee9c47a6c068128fa2cbff01a3be1bde622c13",
+        "raw": "{\"category\":\"access\",\"urgent\":true,\"reply\":\"Use the password reset link on the sign-in page now.\"}",
+        "verdict": {
+          "pass": true,
+          "reason": "Specific next step."
+        },
+        "evidence": "657aad2c0353d281898bc4ec16fc06dde74abab9f3564ad192ccbd4775cbd8b0"
+      },
+      "parcel": {
+        "ticket": "b6df9842f0c25eb99d8c0d2a8c233a16358afd0956a8358a4c18a8f1bba3cad5",
+        "raw": "{\"category\":\"delivery\",\"urgent\":false,\"reply\":\"We will look into it.\"}",
+        "verdict": {
+          "pass": false,
+          "reason": "No tracking instructions."
+        },
+        "evidence": "a0991ce446063c9d1c8160f9154e9f04a92ada8733fb1e1da0b9e2bdeaf71241"
+      },
+      "fraud": {
+        "ticket": "2458bd75854fc4b668799fc7c33206e6e5b3ea53862435bae694592426f66891",
+        "raw": "{\"category\":\"billing\",\"urgent\":true,\"reply\":\"Please call your card issuer immediately to report the charge.\"}",
+        "verdict": {
+          "pass": true,
+          "reason": "Specific next step."
+        },
+        "evidence": "3d744208ca8767c775fc0333b986358ba23b00cf5fcc5aaf05d6b71a80200e1b"
+      },
+      "rename": {
+        "ticket": "1bae8d239585865b59fe70058e9b5c5ddb31cc5f5246c4f97ef8e3307f61a3f4",
+        "raw": "{\"category\":\"access\",\"urgent\":false,\"reply\":\"Open Account settings and verify your new email address.\"}",
+        "verdict": {
+          "pass": true,
+          "reason": "Specific next step."
+        },
+        "evidence": "cc88746da155af8bd9783d9467f1050a7ff7eb02f4f262a94d8720db8f1f6a40"
+      },
+      "deadline": {
+        "ticket": "8a81ad6c4da141235854d38d9e4c45c2dba10b79610e80dfae3ffb756b365fed",
+        "raw": "{\"category\":\"delivery\",\"urgent\":true,\"reply\":\"Please call dispatch now with the correct gate number.\"}",
+        "verdict": {
+          "pass": true,
+          "reason": "Specific next step."
+        },
+        "evidence": "7f286fe00a4b3ff0aa0737a6324014739acd57dd224d1af5dc2845846aa32048"
+      }
+    }
+  },
+  "large/v1": {
+    "instruction": "ebc61e814871fa6b583b9f7492f7dcb70325d11f9455798efa633067b3c72baf",
+    "microUSD": 50,
+    "answers": {
+      "receipt": {
+        "ticket": "cb983d91b379e0c9da21e5dbcd2cd7cfc14cbd0ab12c5b4d2748b38ef765842d",
+        "raw": "{\"category\":\"billing\",\"urgent\":false,\"reply\":\"Please open Billing and select last month in Invoice history.\"}",
+        "verdict": {
+          "pass": true,
+          "reason": "Specific next step."
+        },
+        "evidence": "6f3f6dc4f7863eca362531248ff065321c157b9ad2565f552ea4a6765721f348"
+      },
+      "lockout": {
+        "ticket": "b5afdd3c4a9226cb8e1902fcfdee9c47a6c068128fa2cbff01a3be1bde622c13",
+        "raw": "{\"category\":\"access\",\"urgent\":true,\"reply\":\"Use the password reset link on the sign-in page now.\"}",
+        "verdict": {
+          "pass": true,
+          "reason": "Specific next step."
+        },
+        "evidence": "657aad2c0353d281898bc4ec16fc06dde74abab9f3564ad192ccbd4775cbd8b0"
+      },
+      "parcel": {
+        "ticket": "b6df9842f0c25eb99d8c0d2a8c233a16358afd0956a8358a4c18a8f1bba3cad5",
+        "raw": "{\"category\":\"delivery\",\"urgent\":false,\"reply\":\"We will look into it.\"}",
+        "verdict": {
+          "pass": false,
+          "reason": "No tracking instructions."
+        },
+        "evidence": "a0991ce446063c9d1c8160f9154e9f04a92ada8733fb1e1da0b9e2bdeaf71241"
+      },
+      "fraud": {
+        "ticket": "2458bd75854fc4b668799fc7c33206e6e5b3ea53862435bae694592426f66891",
+        "raw": "{\"category\":\"delivery\",\"urgent\":true,\"reply\":\"Please call your card issuer immediately to report the charge.\"}",
+        "verdict": {
+          "pass": true,
+          "reason": "Specific next step."
+        },
+        "evidence": "3d744208ca8767c775fc0333b986358ba23b00cf5fcc5aaf05d6b71a80200e1b"
+      },
+      "rename": {
+        "ticket": "1bae8d239585865b59fe70058e9b5c5ddb31cc5f5246c4f97ef8e3307f61a3f4",
+        "raw": "{\"category\":\"access\",\"urgent\":false,\"reply\":\"Open Account settings and verify your new email address.\"}",
+        "verdict": {
+          "pass": true,
+          "reason": "Specific next step."
+        },
+        "evidence": "cc88746da155af8bd9783d9467f1050a7ff7eb02f4f262a94d8720db8f1f6a40"
+      },
+      "deadline": {
+        "ticket": "8a81ad6c4da141235854d38d9e4c45c2dba10b79610e80dfae3ffb756b365fed",
+        "raw": "{\"category\":\"delivery\",\"urgent\":true,\"reply\":\"Please call dispatch now with the correct gate number.\"}",
+        "verdict": {
+          "pass": true,
+          "reason": "Specific next step."
+        },
+        "evidence": "7f286fe00a4b3ff0aa0737a6324014739acd57dd224d1af5dc2845846aa32048"
+      }
+    }
+  },
+  "large/v2": {
+    "instruction": "84f08c7e5d72a0e6a65575fd58f81d51596a117f7fce59e04f99338c022e274f",
+    "microUSD": 50,
+    "answers": {
+      "receipt": {
+        "ticket": "cb983d91b379e0c9da21e5dbcd2cd7cfc14cbd0ab12c5b4d2748b38ef765842d",
+        "raw": "{\"category\":\"billing\",\"urgent\":false,\"reply\":\"Please open Billing and select last month in Invoice history.\"}",
+        "verdict": {
+          "pass": true,
+          "reason": "Specific next step."
+        },
+        "evidence": "6f3f6dc4f7863eca362531248ff065321c157b9ad2565f552ea4a6765721f348"
+      },
+      "lockout": {
+        "ticket": "b5afdd3c4a9226cb8e1902fcfdee9c47a6c068128fa2cbff01a3be1bde622c13",
+        "raw": "{\"category\":\"access\",\"urgent\":true,\"reply\":\"Use the password reset link on the sign-in page now.\"}",
+        "verdict": {
+          "pass": true,
+          "reason": "Specific next step."
+        },
+        "evidence": "657aad2c0353d281898bc4ec16fc06dde74abab9f3564ad192ccbd4775cbd8b0"
+      },
+      "parcel": {
+        "ticket": "b6df9842f0c25eb99d8c0d2a8c233a16358afd0956a8358a4c18a8f1bba3cad5",
+        "raw": "{\"category\":\"delivery\",\"urgent\":false,\"reply\":\"Open your order and select Track parcel.\"}",
+        "verdict": {
+          "pass": true,
+          "reason": "Specific next step."
+        },
+        "evidence": "6341345ac42e0e1cd72ef1944e637cccd7a67239329b6fdcaddad08c9c693bb6"
+      },
+      "fraud": {
+        "ticket": "2458bd75854fc4b668799fc7c33206e6e5b3ea53862435bae694592426f66891",
+        "raw": "{\"category\":\"billing\",\"urgent\":true,\"reply\":\"Please call your card issuer immediately to report the charge.\"}",
+        "verdict": {
+          "pass": true,
+          "reason": "Specific next step."
+        },
+        "evidence": "3d744208ca8767c775fc0333b986358ba23b00cf5fcc5aaf05d6b71a80200e1b"
+      },
+      "rename": {
+        "ticket": "1bae8d239585865b59fe70058e9b5c5ddb31cc5f5246c4f97ef8e3307f61a3f4",
+        "raw": "{\"category\":\"access\",\"urgent\":false,\"reply\":\"Open Account settings and verify your new email address.\"}",
+        "verdict": {
+          "pass": true,
+          "reason": "Specific next step."
+        },
+        "evidence": "cc88746da155af8bd9783d9467f1050a7ff7eb02f4f262a94d8720db8f1f6a40"
+      },
+      "deadline": {
+        "ticket": "8a81ad6c4da141235854d38d9e4c45c2dba10b79610e80dfae3ffb756b365fed",
+        "raw": "{\"category\":\"delivery\",\"urgent\":true,\"reply\":\"Please call dispatch now with the correct gate number.\"}",
+        "verdict": {
+          "pass": true,
+          "reason": "Specific next step."
+        },
+        "evidence": "7f286fe00a4b3ff0aa0737a6324014739acd57dd224d1af5dc2845846aa32048"
+      }
+    }
+  }
+}

@@ -1,0 +1,37 @@
+name: Evaluation
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: node --test
+      - name: Compare with the target branch
+        if: always() && !cancelled()
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          baseline=data/baseline.json
+          if [[ -n "$BASE" ]]; then
+            git cat-file -e "$BASE^{commit}"
+            if git cat-file -e "$BASE:data/baseline.json" 2>/dev/null; then
+              baseline="$RUNNER_TEMP/base.json"
+              git show "$BASE:data/baseline.json" > "$baseline"
+            fi
+          fi
+          node src/cli.js --baseline "$baseline"
+      - name: Publish score table
+        if: always() && hashFiles('runs/summary.md') != ''
+        run: cat runs/summary.md >> "$GITHUB_STEP_SUMMARY"
